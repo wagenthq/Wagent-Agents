@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0052FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#0052FF" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0052FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur1">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glow-filter">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071020"/>
+      <stop offset="100%" stop-color="#040c18"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0052FF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer glow aura -->
+  <circle cx="100" cy="100" r="95" fill="url(#glow1)"/>
+
+  <!-- Outer ring -->
+  <circle cx="100" cy="100" r="90" stroke="#0052FF" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="4 6"/>
+
+  <!-- Inner glow ring -->
+  <circle cx="100" cy="100" r="82" stroke="#00E5FF" stroke-width="0.5" stroke-opacity="0.15"/>
+
+  <!-- Main robot head body -->
+  <rect x="42" y="54" width="116" height="100" rx="16" fill="url(#bodyGrad)" stroke="#0052FF" stroke-width="1.5"/>
+
+  <!-- Top highlight edge -->
+  <rect x="42" y="54" width="116" height="2" rx="1" fill="#0052FF" opacity="0.6"/>
+
+  <!-- Circuit traces on body - horizontal -->
+  <line x1="42" y1="85" x2="58" y2="85" stroke="#0052FF" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="142" y1="85" x2="158" y2="85" stroke="#0052FF" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="42" y1="125" x2="58" y2="125" stroke="#0052FF" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="142" y1="125" x2="158" y2="125" stroke="#0052FF" stroke-width="0.5" stroke-opacity="0.4"/>
+
+  <!-- Circuit nodes -->
+  <circle cx="58" cy="85" r="2" fill="#0052FF" opacity="0.5"/>
+  <circle cx="142" cy="85" r="2" fill="#0052FF" opacity="0.5"/>
+  <circle cx="58" cy="125" r="2" fill="#00E5FF" opacity="0.4"/>
+  <circle cx="142" cy="125" r="2" fill="#00E5FF" opacity="0.4"/>
+
+  <!-- Left eye socket -->
+  <rect x="56" y="70" width="32" height="26" rx="6" fill="#020609" stroke="#00E5FF" stroke-width="1.5"/>
+  <rect x="56" y="70" width="32" height="2" rx="1" fill="#00E5FF" opacity="0.4"/>
+
+  <!-- Right eye socket -->
+  <rect x="112" y="70" width="32" height="26" rx="6" fill="#020609" stroke="#00E5FF" stroke-width="1.5"/>
+  <rect x="112" y="70" width="32" height="2" rx="1" fill="#00E5FF" opacity="0.4"/>
+
+  <!-- Left eye glow -->
+  <ellipse cx="72" cy="83" rx="8" ry="8" fill="#00E5FF" opacity="0.12" filter="url(#blur1)"/>
+  <circle cx="72" cy="83" r="6" fill="#020609"/>
+  <circle cx="72" cy="83" r="5" fill="#00E5FF" opacity="0.9" filter="url(#glow-filter)"/>
+  <!-- Eye highlight -->
+  <circle cx="69" cy="80" r="1.5" fill="white" opacity="0.8"/>
+
+  <!-- Right eye glow -->
+  <ellipse cx="128" cy="83" rx="8" ry="8" fill="#00E5FF" opacity="0.12" filter="url(#blur1)"/>
+  <circle cx="128" cy="83" r="6" fill="#020609"/>
+  <circle cx="128" cy="83" r="5" fill="#00E5FF" opacity="0.9" filter="url(#glow-filter)"/>
+  <circle cx="125" cy="80" r="1.5" fill="white" opacity="0.8"/>
+
+  <!-- Mouth / data display bar -->
+  <rect x="68" y="108" width="64" height="14" rx="4" fill="#020609" stroke="#0052FF" stroke-width="1"/>
+  <!-- Mouth data segments -->
+  <rect x="72" y="112" width="6" height="6" rx="1" fill="#0052FF" opacity="0.9"/>
+  <rect x="81" y="112" width="6" height="6" rx="1" fill="#0052FF" opacity="0.6"/>
+  <rect x="90" y="112" width="6" height="6" rx="1" fill="#00E5FF" opacity="0.9"/>
+  <rect x="99" y="112" width="6" height="6" rx="1" fill="#0052FF" opacity="0.5"/>
+  <rect x="108" y="112" width="6" height="6" rx="1" fill="#0052FF" opacity="0.8"/>
+  <rect x="117" y="112" width="6" height="6" rx="1" fill="#00E5FF" opacity="0.7"/>
+  <rect x="126" y="112" width="6" height="6" rx="1" fill="#0052FF" opacity="0.4"/>
+
+  <!-- Nose / center badge -->
+  <rect x="88" y="99" width="24" height="6" rx="2" fill="#0052FF" opacity="0.3" stroke="#0052FF" stroke-width="0.5"/>
+  <rect x="92" y="101" width="16" height="2" rx="1" fill="#00E5FF" opacity="0.7"/>
+
+  <!-- Antenna base -->
+  <rect x="96" y="38" width="8" height="18" rx="3" fill="#0052FF" stroke="#0052FF" stroke-width="0.5"/>
+
+  <!-- Antenna orb -->
+  <circle cx="100" cy="32" r="10" fill="#020609" stroke="#00E5FF" stroke-width="1.5"/>
+  <circle cx="100" cy="32" r="7" fill="#00E5FF" opacity="0.2"/>
+  <circle cx="100" cy="32" r="4" fill="#00E5FF" opacity="0.9" filter="url(#glow-filter)"/>
+  <circle cx="100" cy="32" r="8" stroke="#00E5FF" stroke-width="0.5" stroke-opacity="0.3" stroke-dasharray="3 3"/>
+
+  <!-- Left ear/side panel -->
+  <rect x="28" y="76" width="16" height="30" rx="6" fill="#071020" stroke="#0052FF" stroke-width="1"/>
+  <rect x="31" y="82" width="4" height="4" rx="1" fill="#0052FF" opacity="0.7"/>
+  <rect x="31" y="90" width="4" height="4" rx="1" fill="#00E5FF" opacity="0.5"/>
+  <rect x="31" y="98" width="4" height="4" rx="1" fill="#0052FF" opacity="0.3"/>
+
+  <!-- Right ear/side panel -->
+  <rect x="156" y="76" width="16" height="30" rx="6" fill="#071020" stroke="#0052FF" stroke-width="1"/>
+  <rect x="165" y="82" width="4" height="4" rx="1" fill="#0052FF" opacity="0.7"/>
+  <rect x="165" y="90" width="4" height="4" rx="1" fill="#00E5FF" opacity="0.5"/>
+  <rect x="165" y="98" width="4" height="4" rx="1" fill="#0052FF" opacity="0.3"/>
+
+  <!-- Bottom neck connector -->
+  <rect x="82" y="152" width="36" height="10" rx="3" fill="#071020" stroke="#0052FF" stroke-width="1"/>
+  <line x1="90" y1="156" x2="90" y2="158" stroke="#00E5FF" stroke-width="1" opacity="0.6"/>
+  <line x1="100" y1="156" x2="100" y2="158" stroke="#0052FF" stroke-width="1" opacity="0.6"/>
+  <line x1="110" y1="156" x2="110" y2="158" stroke="#00E5FF" stroke-width="1" opacity="0.6"/>
+
+  <!-- Corner circuit nodes on head -->
+  <circle cx="48" cy="60" r="2.5" fill="#0052FF" opacity="0.5"/>
+  <circle cx="152" cy="60" r="2.5" fill="#0052FF" opacity="0.5"/>
+  <circle cx="48" cy="148" r="2.5" fill="#00E5FF" opacity="0.4"/>
+  <circle cx="152" cy="148" r="2.5" fill="#00E5FF" opacity="0.4"/>
+
+  <!-- Corner circuit lines -->
+  <polyline points="42,68 42,60 50,60" stroke="#0052FF" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+  <polyline points="158,68 158,60 150,60" stroke="#0052FF" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+  <polyline points="42,140 42,148 50,148" stroke="#00E5FF" stroke-width="1" stroke-opacity="0.4" fill="none"/>
+  <polyline points="158,140 158,148 150,148" stroke="#00E5FF" stroke-width="1" stroke-opacity="0.4" fill="none"/>
+
+  <!-- Screen reflection highlight -->
+  <rect x="44" y="56" width="40" height="4" rx="2" fill="white" opacity="0.03"/>
+
+  <!-- Dollar sign overlay subtle -->
+  <text x="100" y="145" text-anchor="middle" font-family="monospace" font-size="7" fill="#0052FF" opacity="0.4" letter-spacing="2">AGT-01</text>
+</svg>

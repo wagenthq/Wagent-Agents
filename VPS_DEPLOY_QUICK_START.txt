@@ -1,0 +1,26 @@
+WAGENT VPS QUICK START
+
+1. Upload this zip to your VPS and unzip it.
+2. Inside the project folder run:
+   npm install
+
+3. This production zip includes a .env for current testing with the current CA and keys.
+   Before public launch, review .env and rotate any private keys/API keys that were shared.
+   Never put private keys in frontend files.
+
+4. Start forever with PM2:
+   npm install -g pm2
+   pm2 start server.js --name wagent-site --update-env
+   pm2 start worker.js --name wagent-agents --update-env
+   pm2 start x-listener.js --name wagent-x-listener --update-env
+   pm2 save
+   pm2 startup
+
+5. Check:
+   pm2 status
+   curl http://localhost:3000/api/health
+   curl http://localhost:3000/api/agent-feed
+
+6. Connect domain with Nginx reverse proxy to port 3000.
+
+Important: X API 429 means X rate limit / too many stream connections. The fixed listener waits 15 minutes instead of spamming.
