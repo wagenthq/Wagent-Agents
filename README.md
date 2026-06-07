@@ -14,12 +14,12 @@ WAGENT is an autonomous agent-powered memecoin ecosystem for Base. The codebase 
 
 | Agent | Allocation | % of Agent Wallet | % of Total Supply | Purpose |
 | --- | ---: | ---: | ---: | --- |
-| TIPPER-02 | 10B | 50% | 5% | Rewards useful attention across X/Farcaster |
-| DROPPER-04 | 4.5B | 22.5% | 2.25% | Airdrops to builders, holders, and active Base users |
-| TREASURY-01 | 3.5B | 17.5% | 1.75% | Ecosystem incentives, contests, integrations, emergency support |
-| BURNER-03 | 2B | 10% | 1% | Milestone-based burn events |
+| TIPPER-02 | 500M | 50% | 5% | Rewards useful attention across X/Farcaster |
+| DROPPER-04 | 250M | 22.5% | 2.25% | Airdrops to builders, holders, and active Base users |
+| TREASURY-01 | 175M | 17.5% | 1.75% | Ecosystem incentives, contests, integrations, emergency support |
+| BURNER-03 | 100M | 10% | 1% | Milestone-based burn events |
 
-Total agent allocation: `20B WAGENT`, equal to `10%` of supply.
+Total agent allocation: `10B WAGENT`, equal to `10%` of supply.
 
 ## Safety Model
 
@@ -45,9 +45,9 @@ Never disable dry-run or global pause until token CA, private keys, caps, RPC, a
 After launch, add the token address only in environment config:
 
 ```bash
-TOKEN_CONTRACT_ADDRESS=0xCCC40c4EACBfd2197A21476F1B06dA46B701a526
-NEXT_PUBLIC_TOKEN_CA=0xCCC40c4EACBfd2197A21476F1B06dA46B701a526
-TOKEN_CA_STATUS=active
+TOKEN_CONTRACT_ADDRESS=TBA
+NEXT_PUBLIC_TOKEN_CA=TBA
+TOKEN_CA_STATUS=inactive
 ```
 
 Then restart:
